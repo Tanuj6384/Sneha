@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Forever Sneha ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  background:#100611;
+  color:#fff0f4;
+  font-family:'Playfair Display',serif;
+  overflow-x:hidden;
+}
+
+.screen{
+  min-height:100vh;
+  display:none;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:35px 22px;
+  position:relative;
+  background:
+  radial-gradient(ellipse at center,#51132e 0%,#210d20 48%,#100611 100%);
+}
+
+.screen.active{display:flex;animation:appear 1.5s ease}
+
+@keyframes appear{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.script{
+ font-family:'Dancing Script',cursive;
+ color:#ffb2c9;
+}
+
+h1{font-size:clamp(36px,8vw,65px);margin:20px 0}
+h2{font-size:clamp(27px,6vw,42px);margin:20px 0}
+p{
+ font-size:clamp(16px,3.8vw,20px);
+ line-height:2;
+ margin:13px 0;
+ color:#ffe5ec;
+}
+
+button{
+ padding:15px 30px;
+ border:1px solid #ff9fbc;
+ border-radius:40px;
+ background:linear-gradient(45deg,#9e2450,#e34b7c);
+ color:white;
+ font-size:16px;
+ cursor:pointer;
+ margin-top:28px;
+ box-shadow:0 0 25px #d83c7466;
+ transition:.3s;
+}
+button:hover{transform:scale(1.06)}
+
+.heart{
+ font-size:85px;
+ animation:beat 1.5s infinite;
+ filter:drop-shadow(0 0 20px #ff477e);
+}
+@keyframes beat{
+ 50%{transform:scale(1.18)}
+}
+
+.card{
+ width:min(650px,100%);
+ padding:30px 23px;
+ border:1px solid #f9a1bd55;
+ border-radius:22px;
+ background:#ffffff0b;
+ box-shadow:0 0 35px #ff427d17;
+}
+
+.line{
+ width:80px;
+ height:1px;
+ background:#ffb2c9;
+ margin:22px auto;
+}
+
+.small{
+ color:#ffb2c9;
+ font-style:italic;
+}
+
+.music{
+ position:fixed;
+ top:15px;
+ right:15px;
+ z-index:10;
+ margin:0;
+ padding:10px 16px;
+ font-size:13px;
+}
+
+.petal{
+ position:fixed;
+ top:-30px;
+ z-index:5;
+ pointer-events:none;
+ animation:fall linear forwards;
+}
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(600deg);opacity:0}
+}
+
+.final{
+ color:#ffe2a5;
+ font-family:'Dancing Script',cursive;
+ font-size:clamp(30px,7vw,48px);
+ line-height:1.6;
+ text-shadow:0 0 18px #ffb44a;
+ animation:shine 2s infinite alternate;
+}
+@keyframes shine{
+ to{text-shadow:0 0 35px #ffc66b;transform:scale(1.025)}
+}
+
+#letter{
+ text-align:left;
+ padding:30px 24px;
+ background:#fff0e8;
+ color:#57263b;
+ border-radius:5px;
+ box-shadow:0 0 35px #ffb5ca33;
+ width:min(620px,100%);
+}
+#letter p{color:#57263b;font-size:17px;line-height:2}
+#letter .script{color:#a42c59}
+
+.music-note{font-size:12px;color:#ffc2d5;margin-top:15px}
+</style>
+</head>
+
+<body>
+
+<audio id="song" loop>
+ <source src="romantic.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music" onclick="musicToggle()" id="musicBtn">♫ Play Music</button>
+
+<!-- INTRO -->
+<section class="screen active" id="s1">
+
+ <div class="heart">💌</div>
+
+ <p class="small">A little surprise for someone special...</p>
+
+ <h1 class="script">Hey Sneha ❤️</h1>
+
+ <p>
+  Aaj tumhare liye kuch likha hai...<br>
+  Jo shayad main kabhi saamne se<br>
+  itni aasani se keh nahi paunga.
+ </p>
+
+ <p class="small">Please read it with your heart. 🥹</p>
+
+ <button onclick="start()">Open Your Letter ❤️</button>
+
+ <div class="music-note">Best experienced with headphones 🎧</div>
+
+</section>
+
+<!-- INTRODUCTION -->
+<section class="screen" id="s2">
+
+ <div class="heart">❤️</div>
+
+ <h1 class="script">Dear Sneha...</h1>
+
+ <p>
+  Pata hai, kabhi kabhi sochta hoon<br>
+  ki meri zindagi mein tumhara aana<br>
+  kitni khoobsurat baat hai.
+ </p>
+
+ <p>
+  Shayad main har baar apni feelings<br>
+  sahi words mein express nahi kar pata...
+ </p>
+
+ <p>
+  Lekin aaj dil ki kuch baatein<br>
+  sirf tumhare naam karna chahta hoon.
+ </p>
+
+ <button onclick="go(3)">Turn The Page 💗</button>
+
+</section>
+
+<!-- LETTER -->
+<section class="screen" id="s3">
+
+ <div id="letter">
+
+  <h2 class="script">My Dearest Sneha, ❤️</h2>
+
+  <div class="line"></div>
+
+  <p>
+   Mujhe nahi pata ki main kitna perfect insaan hoon,
+   lekin ek baat jaanta hoon...
+   tum meri zindagi ka woh hissa ho
+   jise main kabhi khona nahi chahta.
+  </p>
+
+  <p>
+   Tumhari chhoti-chhoti baatein,
+   tumhara gussa, tumhari smile,
+   tumhara bachpana aur tumhari narazgi...
+   mujhe tumhari har ada apni lagti hai.
+  </p>
+
+  <p>
+   Main tumse sirf tumhari achhi baaton ke liye
+   pyaar nahi karta.
+   Main tumhe tumhari har feeling ke saath
+   apnana chahta hoon.
+  </p>
+
+  <p>
+   Jab tum khush ho, main tumhari khushi
+   ka hissa banna chahta hoon.
+   Jab tum udaas ho, main woh insaan banna chahta hoon
+   jiske saamne tum bina dare apna dil khol sako.
+  </p>
+
+  <p>
+   Main chahta hoon ki tum mere saath
+   sirf pyaar hi nahi, sukoon bhi mehsoos karo.
+  </p>
+
+  <div class="line"></div>
+
+  <h2 class="script">With all my heart, Tanuj ❤️</h2>
+
+ </div>
+
+ <button onclick="go(4)">There Is More... 🥹</button>
+
+</section>
+
+<!-- THINGS I LOVE -->
+<section class="screen" id="s4">
+
+ <h1 class="script">A Few Things...</h1>
+
+ <p class="small">That I never want you to forget ❤️</p>
+
+ <div class="card">
+
+  <p>🌷 You are special, even on your ordinary days.</p>
+
+  <div class="line"></div>
+
+  <p>❤️ You don't have to be perfect to be loved.</p>
+
+  <div class="line"></div>
+
+  <p>🫶 Your feelings will always matter to me.</p>
+
+  <div class="line"></div>
+
+  <p>🏡 I want to build a home where we both feel safe.</p>
+
+  <div class="line"></div>
+
+  <p>💍 I don't just dream about marrying you, I dream about living every little moment with you.</p>
+
+ </div>
+
+ <button onclick="go(5)">Our Forever Promise 💍</button>
+
+</section>
+
+<!-- PROMISE -->
+<section class="screen" id="s5">
+
+ <div class="heart">💍</div>
+
+ <h1 class="script">A Promise, Sneha...</h1>
+
+ <div class="card">
+
+  <p>
+   Main ye promise nahi karunga<br>
+   ki hamari life mein kabhi problems nahi aayengi.
+  </p>
+
+  <p>
+   Lekin itna zaroor kehna chahta hoon...
+  </p>
+
+  <p>
+   Har mushkil mein tumhara saath dene ki
+   koshish karunga.
+  </p>
+
+  <p>
+   Tumhari baat sununga, tumhe samjhunga,
+   apni galtiyon ko accept karunga
+   aur har din hamare rishte ko behtar banane
+   ki koshish karunga.
+  </p>
+
+  <p>
+   Mujhe duniya ki sabse perfect wife nahi chahiye...
+   mujhe meri Sneha chahiye. ❤️
+  </p>
+
+ </div>
+
+ <button onclick="go(6)">One Last Thing... ❤️</button>
+
+</section>
+
+<!-- FINAL -->
+<section class="screen" id="s6">
+
+ <div class="heart">❤️</div>
+
+ <p class="small">If I could choose again...</p>
+
+ <h1 class="script">I Would Choose You.</h1>
+
+ <div class="line"></div>
+
+ <div class="card">
+
+  <p class="final">
+   Agar mujhe dobara zindagi mile,
+   toh main phir se tumhe hi choose karunga.
+  </p>
+
+  <div class="line"></div>
+
+  <p>
+   Na kisi aur ki talaash hogi,<br>
+   na kisi aur ki khwahish...
+  </p>
+
+  <p>
+   Bas tum, main,<br>
+   aur hamari ek khoobsurat si duniya.
+  </p>
+
+  <h1 class="script">I Love You, Sneha! ❤️</h1>
+
+  <p class="small">Forever yours, Tanuj 🥹</p>
+
+ </div>
+
+ <p style="margin-top:30px">
+  This is not just a letter.<br>
+  These are my feelings for you.
+ </p>
+
+ <button onclick="go(1)">Read Again ❤️</button>
+
+</section>
+
+<script>
+
+const song=document.getElementById('song');
+const musicBtn=document.getElementById('musicBtn');
+
+async function musicToggle(){
+ if(song.paused){
+  try{
+   await song.play();
+   musicBtn.innerText="⏸ Pause Music";
+  }catch(e){
+   alert("Please add romantic.mp3 to your repository.");
+  }
+ }else{
+  song.pause();
+  musicBtn.innerText="♫ Play Music";
+ }
+}
+
+function start(){
+ song.play().then(()=>{
+  musicBtn.innerText="⏸ Pause Music";
+ }).catch(()=>{});
+ go(2);
+}
+
+function go(n){
+ document.querySelectorAll('.screen').forEach(s=>{
+  s.classList.remove('active');
+ });
+ document.getElementById('s'+n).classList.add('active');
+ window.scrollTo(0,0);
+}
+
+function createPetal(){
+ const p=document.createElement('div');
+ p.className='petal';
+ p.innerHTML=['🌹','❤️','🌸','💕'][Math.floor(Math.random()*4)];
+ p.style.left=Math.random()*100+'vw';
+ p.style.fontSize=(14+Math.random()*18)+'px';
+ p.style.animationDuration=(5+Math.random()*5)+'s';
+ document.body.appendChild(p);
+ setTimeout(()=>p.remove(),10000);
+}
+
+setInterval(createPetal,650);
+
+</script>
+
+</body>
+</html>
